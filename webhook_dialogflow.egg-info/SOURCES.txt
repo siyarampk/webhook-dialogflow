@@ -1,0 +1,8 @@
+README.md
+main.py
+pyproject.toml
+webhook_dialogflow.egg-info/PKG-INFO
+webhook_dialogflow.egg-info/SOURCES.txt
+webhook_dialogflow.egg-info/dependency_links.txt
+webhook_dialogflow.egg-info/requires.txt
+webhook_dialogflow.egg-info/top_level.txt
